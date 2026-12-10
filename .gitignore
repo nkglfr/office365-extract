@@ -1,0 +1,12 @@
+# Build output
+*.exe
+/dist/
+*.zip
+
+# Go
+go.work
+go.work.sum
+
+# Local test output
+/_extraction/
+/_reports/
