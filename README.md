@@ -56,7 +56,7 @@ Requirements: [Go](https://go.dev/dl/) 1.24 or later. The build works from Windo
 
 ```bash
 go mod tidy
-GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -H windowsgui" -o Office365Extract.exe .
+GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -H windowsgui -X main.version=$(cat VERSION)" -o Office365Extract.exe .
 ```
 
 On Windows (PowerShell):
@@ -79,7 +79,13 @@ go test ./...
 go run github.com/akavel/rsrc@latest -manifest app.manifest -ico app.ico -arch amd64 -o rsrc_windows_amd64.syso
 ```
 
-Each tag `v*` pushed to the repository triggers a GitHub Actions build that publishes the executable as a release.
+## Releasing
+
+1. Write the new version in the `VERSION` file (for example `0.2.0`).
+2. Add a `## 0.2.0` section at the top of `CHANGELOG.md`.
+3. Push to `main`.
+
+The `release` workflow then tests and builds the executable, creates the `v0.2.0` tag, and publishes the GitHub release with the executable, a zip with the documentation, and SHA-256 checksums. The version number appears in the window title.
 
 ## Project layout
 

@@ -20,6 +20,9 @@ import (
 
 const appTitle = "Office 365 Extract — Microsoft Graph"
 
+// version is set at build time: -ldflags "-X main.version=0.1.0"
+var version = "dev"
+
 // ---------- Folder table model ----------
 
 type folderRow struct {
@@ -155,7 +158,7 @@ func main() {
 	lbl := func(t string) Widget { return Label{Text: t} }
 	err := MainWindow{
 		AssignTo: &a.mw,
-		Title:    appTitle,
+		Title:    appTitle + " — v" + version,
 		MinSize:  Size{Width: 980, Height: 720},
 		Size:     Size{Width: 1180, Height: 860},
 		Layout:   VBox{},
