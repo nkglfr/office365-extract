@@ -436,9 +436,9 @@ func Verify(root string, tol time.Duration, logf func(string, ...any)) (*VerifyR
 	b.WriteString(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Extraction report</title><style>
 body{font-family:Segoe UI,Arial,sans-serif;margin:24px;color:#222}h1{font-size:22px}h2{font-size:17px;margin-top:28px}
 table{border-collapse:collapse;font-size:12px}td,th{border:1px solid #ccc;padding:3px 7px;text-align:right}th{background:#f0f0f0}
-td:first-child{text-align:left}.ko{background:#fde2e2}.warn{background:#fff4d6}.kpi{display:inline-block;margin:0 18px 10px 0;padding:10px 14px;background:#f5f7fa;border-radius:6px}
+td:first-child,th:first-child{text-align:left}.ko{background:#fde2e2}.warn{background:#fff4d6}.kpi{display:inline-block;margin:0 18px 10px 0;padding:10px 14px;background:#f5f7fa;border-radius:6px}
 .kpi b{display:block;font-size:20px}</style></head><body>`)
-	fmt.Fprintf(&b, "<h1>Extraction and date consistency report</h1><p>Generated on %s — tolerance: %s</p>", time.Now().Format("2006-01-02 15:04"), tol)
+	fmt.Fprintf(&b, "<h1>Extraction and date consistency report</h1><p>Generated on %s — tolerance: %s</p>", time.Now().Format("2006-01-02 15:04"), fmt.Sprintf("%.0f h", tol.Hours()))
 	fmt.Fprintf(&b, `<div class="kpi">Messages in manifest<b>%d</b></div><div class="kpi">Missing files<b>%d</b></div><div class="kpi">Messages with anomalies<b>%d</b></div><div class="kpi">Message-IDs found in several folders<b>%d</b></div>`,
 		res.Total, res.Missing, res.WithAnomalies, res.Duplicates)
 	if len(res.ImportBatches) > 0 {

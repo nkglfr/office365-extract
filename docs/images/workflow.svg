@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7f"/></marker>
+  </defs>
+  <rect width="1200" height="500" fill="#ffffff"/>
+  <!-- Source -->
+  <rect x="30" y="90" width="300" height="320" rx="14" fill="#eef4fb" stroke="#2f6db5" stroke-width="2"/>
+  <text x="180" y="128" text-anchor="middle" font-size="20" font-weight="700" fill="#1f3864">Microsoft 365</text>
+  <text x="180" y="152" text-anchor="middle" font-size="14" fill="#4a5a6e">Exchange Online</text>
+  <rect x="60" y="180" width="240" height="70" rx="10" fill="#fff" stroke="#9db8da"/>
+  <text x="180" y="210" text-anchor="middle" font-size="16" font-weight="600" fill="#1f3864">Mailbox</text>
+  <text x="180" y="233" text-anchor="middle" font-size="13" fill="#4a5a6e">all folders, hidden, recoverable</text>
+  <rect x="60" y="270" width="240" height="70" rx="10" fill="#fff" stroke="#9db8da"/>
+  <text x="180" y="300" text-anchor="middle" font-size="16" font-weight="600" fill="#1f3864">Online archive</text>
+  <text x="180" y="323" text-anchor="middle" font-size="13" fill="#4a5a6e">In-Place Archive (beta API)</text>
+  <text x="180" y="385" text-anchor="middle" font-size="13" fill="#4a5a6e">accessed through Microsoft Graph</text>
+  <!-- Tool -->
+  <rect x="420" y="60" width="340" height="380" rx="14" fill="#1f3864"/>
+  <text x="590" y="102" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">Office 365 Extract</text>
+  <text x="590" y="126" text-anchor="middle" font-size="14" fill="#c9d6ea">single Windows executable</text>
+  <g font-size="15" fill="#fff">
+    <rect x="450" y="150" width="280" height="44" rx="8" fill="#2f4f80"/><text x="590" y="178" text-anchor="middle">1  Scan folders</text>
+    <rect x="450" y="204" width="280" height="44" rx="8" fill="#2f4f80"/><text x="590" y="232" text-anchor="middle">2  Extract (.eml) · resumable</text>
+    <rect x="450" y="258" width="280" height="44" rx="8" fill="#2f4f80"/><text x="590" y="286" text-anchor="middle">3  Verify dates · reports</text>
+    <rect x="450" y="312" width="280" height="44" rx="8" fill="#2f4f80"/><text x="590" y="340" text-anchor="middle">4  Copy · back up · restore</text>
+  </g>
+  <text x="590" y="400" text-anchor="middle" font-size="13" fill="#c9d6ea">throttling-aware · max 4 requests per mailbox</text>
+  <!-- Outputs -->
+  <g>
+    <rect x="850" y="60" width="320" height="100" rx="12" fill="#f3f8ef" stroke="#4b8b3b" stroke-width="2"/>
+    <text x="1010" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#2d5a22">Local folder</text>
+    <text x="1010" y="122" text-anchor="middle" font-size="13" fill="#4a5a4a">.eml files with original folder tree</text>
+    <text x="1010" y="142" text-anchor="middle" font-size="13" fill="#4a5a4a">HTML / CSV reports · .fts backups</text>
+    <rect x="850" y="200" width="320" height="100" rx="12" fill="#fdf5e8" stroke="#c07a12" stroke-width="2"/>
+    <text x="1010" y="238" text-anchor="middle" font-size="17" font-weight="700" fill="#7a4a06">S3-compatible storage</text>
+    <text x="1010" y="262" text-anchor="middle" font-size="13" fill="#5a4a3a">AWS or any S3 provider</text>
+    <text x="1010" y="282" text-anchor="middle" font-size="13" fill="#5a4a3a">integrity-checked uploads</text>
+    <rect x="850" y="340" width="320" height="100" rx="12" fill="#f4effa" stroke="#6b45a8" stroke-width="2"/>
+    <text x="1010" y="378" text-anchor="middle" font-size="17" font-weight="700" fill="#45277a">Another mailbox</text>
+    <text x="1010" y="402" text-anchor="middle" font-size="13" fill="#4a3a5a">shared mailbox or its archive</text>
+    <text x="1010" y="422" text-anchor="middle" font-size="13" fill="#4a3a5a">same or another tenant · full fidelity</text>
+  </g>
+  <!-- Arrows -->
+  <g stroke="#5b6b7f" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M330 250 L415 250"/>
+    <path d="M760 160 L845 112"/>
+    <path d="M760 250 L845 250"/>
+    <path d="M760 340 L845 388"/>
+  </g>
+  <text x="372" y="240" text-anchor="middle" font-size="12" fill="#5b6b7f">Graph</text>
+</svg>

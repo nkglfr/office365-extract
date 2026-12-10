@@ -40,7 +40,7 @@ jobs:
         run: |
           go build -trimpath -ldflags "-s -w -H windowsgui" -o Office365Extract.exe .
           mkdir -p dist
-          zip -j "dist/Office365Extract-windows-amd64.zip" Office365Extract.exe README.md LICENSE docs/USER_GUIDE.md
+          zip -j "dist/Office365Extract-windows-amd64.zip" Office365Extract.exe README.md LICENSE docs/USER_GUIDE.md docs/ENTRA_SETUP.md
 
       - uses: actions/upload-artifact@v4
         with:

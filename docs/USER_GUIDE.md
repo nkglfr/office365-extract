@@ -36,6 +36,8 @@ In application mode, **Mailbox to extract** is mandatory.
 
 ## 3. Creating the app registration (application mode)
 
+The [Entra ID setup guide](ENTRA_SETUP.md) gives every click and field in detail. Summary:
+
 You need an account with at least the *Cloud Application Administrator* role. Granting admin consent usually needs a *Global Administrator*.
 
 1. Go to **https://entra.microsoft.com → Entra ID → App registrations → New registration**. Give it a name, keep "Accounts in this organizational directory only", and leave the redirect URI empty. Click **Register**.
